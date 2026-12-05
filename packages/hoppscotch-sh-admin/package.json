@@ -1,7 +1,7 @@
 {
   "name": "hoppscotch-sh-admin",
   "private": true,
-  "version": "2026.10.1",
+  "version": "2026.11.1",
   "type": "module",
   "scripts": {
     "test:oidc": "pnpm --dir ../hoppscotch-common exec vitest run --config ../hoppscotch-sh-admin/vitest.config.mjs",
